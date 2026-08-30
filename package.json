@@ -1,0 +1,11 @@
+{
+  "name": "yourcareer-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix yourcareer-app run dev",
+    "build": "npm --prefix yourcareer-app run build",
+    "start": "npm --prefix yourcareer-app run start",
+    "lint": "npm --prefix yourcareer-app run lint"
+  }
+}
